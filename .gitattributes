@@ -1,0 +1,3 @@
+# Переводы строк LF везде: install.sh и config.ini выполняются и читаются на Linux-сервере
+* text=auto eol=lf
+*.png binary
